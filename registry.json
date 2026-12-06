@@ -1,0 +1,48 @@
+{
+  "brokers": [
+    {"id": "spokeo", "name": "Spokeo", "method": "web", "url": "https://www.spokeo.com/optout", "notes": "Find your listing first, submit its URL; email verification"},
+    {"id": "whitepages", "name": "Whitepages", "method": "web", "url": "https://www.whitepages.com/suppression-requests"},
+    {"id": "beenverified", "name": "BeenVerified", "method": "web", "url": "https://www.beenverified.com/app/optout/search"},
+    {"id": "intelius", "name": "Intelius", "method": "web", "url": "https://www.intelius.com/opt-out"},
+    {"id": "radaris", "name": "Radaris", "method": "web", "url": "https://radaris.com/control/privacy"},
+    {"id": "truepeoplesearch", "name": "TruePeopleSearch", "method": "web", "url": "https://www.truepeoplesearch.com/removal"},
+    {"id": "fastpeoplesearch", "name": "FastPeopleSearch", "method": "web", "url": "https://www.fastpeoplesearch.com/removal"},
+    {"id": "mylife", "name": "MyLife", "method": "web", "url": "https://www.mylife.com/ccpa/index.pubview.cmd"},
+    {"id": "peoplefinders", "name": "PeopleFinders", "method": "web", "url": "https://www.peoplefinders.com/opt-out"},
+    {"id": "nuwber", "name": "Nuwber", "method": "web", "url": "https://nuwber.com/removal/link"},
+    {"id": "clustrmaps", "name": "ClustrMaps", "method": "web", "url": "https://clustrmaps.com/bl/opt-out"},
+    {"id": "peekyou", "name": "PeekYou", "method": "web", "url": "https://www.peekyou.com/about/contact/optout"},
+    {"id": "instantcheckmate", "name": "Instant Checkmate", "method": "web", "url": "https://www.instantcheckmate.com/opt-out/"},
+    {"id": "truthfinder", "name": "TruthFinder", "method": "web", "url": "https://www.truthfinder.com/opt-out/"},
+    {"id": "lexisnexis", "name": "LexisNexis", "method": "web", "url": "https://optout.lexisnexis.com/"},
+    {"id": "acxiom", "name": "Acxiom", "method": "web", "url": "https://isapps.acxiom.com/optout/optout.aspx"},
+    {"id": "pipl", "name": "Pipl", "method": "web", "url": "https://pipl.com/personal-information-removal-request"},
+    {"id": "example-broker", "name": "Example Broker", "method": "email", "email": "privacy@example.com", "enabled": false, "notes": "Template: copy, set enabled true, use the broker's real privacy contact"}
+  ],
+  "accounts": [
+    {"id": "github", "name": "GitHub", "method": "web", "check": "https://github.com/{u}", "url": "https://github.com/settings/admin"},
+    {"id": "gitlab", "name": "GitLab", "method": "web", "check": "https://gitlab.com/{u}", "url": "https://gitlab.com/-/profile/account"},
+    {"id": "devto", "name": "DEV", "method": "web", "check": "https://dev.to/{u}", "url": "https://dev.to/settings/account"},
+    {"id": "medium", "name": "Medium", "method": "web", "check": "https://medium.com/@{u}", "url": "https://medium.com/me/settings/security"},
+    {"id": "pinterest", "name": "Pinterest", "method": "web", "check": "https://www.pinterest.com/{u}/", "url": "https://www.pinterest.com/settings/account-settings"},
+    {"id": "replit", "name": "Replit", "method": "web", "check": "https://replit.com/@{u}", "url": "https://replit.com/account"},
+    {"id": "soundcloud", "name": "SoundCloud", "method": "web", "check": "https://soundcloud.com/{u}", "url": "https://soundcloud.com/settings/account"},
+    {"id": "vimeo", "name": "Vimeo", "method": "web", "check": "https://vimeo.com/{u}", "url": "https://vimeo.com/settings"},
+    {"id": "gravatar", "name": "Gravatar", "method": "web", "check": "https://en.gravatar.com/{u}.json", "url": "https://gravatar.com/", "notes": "Account settings > delete"},
+    {"id": "reddit", "name": "Reddit", "method": "web", "url": "https://www.reddit.com/settings/account", "notes": "No auto-check; deleting does not remove old comments from third-party archives"},
+    {"id": "x", "name": "X (Twitter)", "method": "web", "url": "https://x.com/settings/deactivate", "notes": "No auto-check; deactivation has a retention window"},
+    {"id": "instagram", "name": "Instagram", "method": "web", "url": "https://www.instagram.com/accounts/remove/request/permanent/", "notes": "No auto-check"},
+    {"id": "facebook", "name": "Facebook", "method": "web", "url": "https://www.facebook.com/help/delete_account", "notes": "No auto-check"},
+    {"id": "linkedin", "name": "LinkedIn", "method": "web", "url": "https://www.linkedin.com/psettings/close-account", "notes": "No auto-check"},
+    {"id": "tiktok", "name": "TikTok", "method": "web", "url": "https://support.tiktok.com/en/account-and-privacy/deleting-an-account", "notes": "No auto-check; deletion is done in-app"},
+    {"id": "snapchat", "name": "Snapchat", "method": "web", "url": "https://accounts.snapchat.com/accounts/delete_account", "notes": "No auto-check"},
+    {"id": "google-account", "name": "Google Account", "method": "web", "url": "https://myaccount.google.com/delete-services-or-account", "notes": "Consider carefully: affects Gmail, Drive, YouTube"}
+  ],
+  "search": [
+    {"id": "google-results-about-you", "name": "Google: Results about you", "method": "web", "url": "https://myactivity.google.com/results-about-you", "notes": "Removes phone/address/email from Search results; not from the source site"},
+    {"id": "google-outdated", "name": "Google: Remove outdated content", "method": "web", "url": "https://search.google.com/search-console/remove-outdated-content", "notes": "Use after the source page is gone or changed"},
+    {"id": "bing-removal", "name": "Bing: Content removal", "method": "web", "url": "https://www.bing.com/webmasters/contentremoval"},
+    {"id": "wayback", "name": "Internet Archive (Wayback Machine)", "method": "email", "email": "info@archive.org", "notes": "Edit the letter file and list URLs before sending",
+     "body": "Hello,\n\nI am requesting exclusion/removal of archived captures of the following URLs that contain my personal information:\n\n[EDIT: list URLs here]\n\nIdentifiers:\n{ids}\n\nPlease confirm once complete.\n\nRegards,\n{sender}\n"}
+  ]
+}
